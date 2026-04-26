@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Home",
+    "rooms": "Suites",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "hero": {
+    "brand": "Royal Palace",
+    "tagline": "Hotel & Suites",
+    "subtitle": "An address of refined elegance in the heart of Manhattan",
+    "reserve": "Reserve Your Stay",
+    "explore": "Explore Amenities"
+  },
+  "rooms": {
+    "title": "The Suites",
+    "subtitle": "Five private sanctuaries, each a quiet world of its own",
+    "discover": "Discover Suite",
+    "capacity": "Guests",
+    "from": "From",
+    "perNight": "/ night",
+    "book": "Reserve This Suite",
+    "amenities": "Amenities",
+    "gallery": "Gallery",
+    "checkin": "Check in",
+    "checkout": "Check out",
+    "guests": "Guests"
+  },
+  "suites": {
+    "imperial": {
+      "name": "Imperial Suite",
+      "short": "Crowning the 42nd floor with sweeping skyline views",
+      "long": "The Imperial Suite is our most exclusive residence \u2014 a 280 m\u00b2 sanctuary on the 42nd floor crowned by 360\u00b0 views of the Manhattan skyline. Hand-laid marble, custom millwork, and a private terrace define a stay without equal."
+    },
+    "presidential": {
+      "name": "Presidential Suite",
+      "short": "A private residence with a grand piano and library",
+      "long": "Two bedrooms, a formal dining room, and a private library set the Presidential apart. Designed for those who entertain in confidence."
+    },
+    "royal": {
+      "name": "Royal Garden Suite",
+      "short": "Overlooking a private courtyard garden",
+      "long": "A serene retreat opening to a private terrace garden, where the city softens into birdsong and bespoke fragrance."
+    },
+    "executive": {
+      "name": "Executive Suite",
+      "short": "Quiet sophistication for the modern traveller",
+      "long": "Tailored for the discerning traveller \u2014 a study, a king bedroom, and a marble bath dressed in Carrara."
+    },
+    "deluxe": {
+      "name": "Deluxe King",
+      "short": "Refined comfort with cinematic city views",
+      "long": "Our signature room, finished in ivory and bronze, with floor-to-ceiling windows framing the Manhattan skyline."
+    }
+  },
+  "amenities": {
+    "title": "In every suite",
+    "wifi": "High-speed Wi-Fi",
+    "spa": "Spa access",
+    "minibar": "Curated minibar",
+    "concierge": "24h concierge",
+    "view": "Skyline view",
+    "bath": "Marble bath",
+    "tv": "Smart cinema",
+    "breakfast": "Champagne breakfast"
+  },
+  "gallery": {
+    "title": "The Palace",
+    "subtitle": "Spaces for stillness, ceremony, and quiet conversation"
+  },
+  "reviews": {
+    "title": "In Their Words",
+    "subtitle": "From those who have stayed",
+    "items": [
+      { "initials": "EV", "name": "E. Vasquez", "quote": "An evening at the Royal Palace is a study in restraint \u2014 every detail considered, nothing announced." },
+      { "initials": "AK", "name": "A. Kuroda", "quote": "I have stayed in the great hotels of Paris and Kyoto. Few match this level of quiet, considered grace." },
+      { "initials": "MR", "name": "M. Rothberg", "quote": "The concierge anticipated requests I had not yet voiced. A rare and beautiful thing." },
+      { "initials": "SC", "name": "S. Chen", "quote": "We came for one night and stayed five. The suite, the silence, the service \u2014 unmatched." }
+    ]
+  },
+  "contact": {
+    "title": "Reservations & Concierge",
+    "subtitle": "Our team responds within the hour, day or night",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone",
+    "message": "Your Message",
+    "send": "Send Enquiry",
+    "phoneLabel": "Telephone",
+    "addressLabel": "Address",
+    "address": "1 Park Avenue, Manhattan, New York 10016",
+    "emailLabel": "Concierge",
+    "sent": "Thank you. Our concierge will respond shortly."
+  },
+  "chatbot": {
+    "title": "Concierge",
+    "greeting": "Good evening. How may I assist you tonight?",
+    "placeholder": "Choose a question below",
+    "questions": {
+      "checkin": { "q": "What are check-in times?", "a": "Check-in is from 3:00 PM and check-out by 12:00 noon. Early arrival can be arranged through your concierge." },
+      "rooms": { "q": "Which suites are available?", "a": "We offer five distinct suites, from the Deluxe King to the Imperial Suite on our 42nd floor. May I direct you to a particular style?" },
+      "spa": { "q": "Is the spa open to guests?", "a": "Our spa is open daily 7:00 AM \u2013 11:00 PM and is complimentary for in-house guests. Treatments may be reserved through the concierge." },
+      "dining": { "q": "Tell me about dining", "a": "We host two restaurants and a private rooftop bar. In-suite dining is available around the clock." },
+      "location": { "q": "Where are you located?", "a": "We sit on Park Avenue in the heart of Manhattan, moments from Grand Central and Madison Avenue." },
+      "book": { "q": "How do I reserve a suite?", "a": "You may reserve directly via our Reservations page, or telephone our concierge at +1 (212) 555-0100." }
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "tagline": "An address. A sanctuary. A standard."
+  }
+}
